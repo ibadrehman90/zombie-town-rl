@@ -249,3 +249,7 @@ We learned these the hard way:
   [docs/experiments.md](docs/experiments.md).
 - One game serves one Python program at a time. For parallel runs, copy the folder and change the port in
   `bridge/python_bridge.gd` and `python/town_env.py`.
+
+## License
+
+[MIT](LICENSE). Use it, change it and build on it.
